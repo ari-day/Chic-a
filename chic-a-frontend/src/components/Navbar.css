@@ -1,0 +1,89 @@
+/* Navbar principal */
+.navbar {
+  background: linear-gradient(135deg, #f8c6d8 0%, #ffe0f0 100%);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Logo */
+.navbar a.logo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #e75480;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+/* Contenedor de links principales */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Links de usuario y carrito */
+.nav-links a {
+  padding: 6px 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #e75480;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  background-color: rgba(231, 84, 128, 0.15);
+  color: #ff2e8c;
+  transform: translateY(-2px);
+}
+
+/* Botón de logout */
+.nav-links button {
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 2px solid #e75480;
+  background-color: white;
+  color: #e75480;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-links button:hover {
+  background-color: #e75480;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Selector / input estilizado */
+.navbar select {
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid #e75480;
+  background-color: #fff0f5;
+  color: #e75480;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navbar select:hover {
+  background-color: #ffe0f0;
+}
+
+/* Responsive móvil */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

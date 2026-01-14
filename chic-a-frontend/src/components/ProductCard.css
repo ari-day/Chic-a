@@ -1,0 +1,141 @@
+.product-card {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 15px;
+  width: 220px;
+  margin: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: #e75480;
+  margin-bottom: 5px;
+}
+
+/* STOCK */
+.stock-container {
+  position: relative;
+  height: 12px;
+  background-color: #f3f3f3;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.stock-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #ff9ac8, #e75480);
+  border-radius: 6px;
+  transition: width 0.3s;
+}
+
+.stock-text {
+  font-size: 12px;
+  color: #555;
+  margin-top: 2px;
+  display: block;
+  text-align: center;
+}
+
+.stock-text.low {
+  color: #e75480;
+  font-weight: bold;
+}
+
+/* OPCIONES */
+.options-container {
+  margin: 10px 0;
+}
+
+.options {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 5px;
+}
+
+/* TALLAS */
+.option-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid #e75480;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  color: #e75480;
+  transition: all 0.2s;
+}
+
+.option-circle.selected {
+  background-color: #e75480;
+  color: white;
+}
+
+/* COLORES - texto seleccionable */
+.color-option {
+  padding: 5px 10px;
+  border-radius: 15px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  font-size: 13px;
+  color: #555;
+  transition: all 0.2s;
+}
+
+.color-option.selected {
+  border: 1px solid #e75480;
+  color: #e75480;
+  font-weight: bold;
+}
+
+.color-option:hover {
+  transform: scale(1.05);
+}
+
+/* BOTÓN */
+.add-btn {
+  background-color: #e75480;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.add-btn:hover:enabled {
+  background-color: #c7436a;
+}
+
+.add-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.added-msg {
+  color: #d63384;
+  font-weight: bold;
+  margin-top: 0.3rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
